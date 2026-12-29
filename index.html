@@ -6,6 +6,12 @@
 <title>Khazratjon Amonov — Data Analytics</title>
 <meta name="description" content="Khazratjon Amonov — Data Analytics student at Baruch College. Python, SQL, Tableau, R.">
 <link rel="icon" href="photo.jpg">
+<meta property="og:title" content="Khazratjon Amonov — Data Analytics Portfolio">
+<meta property="og:description" content="Data Analytics student at Baruch College. Fraud.ly Medicare fraud detection, ML models, and dashboards in Python, SQL, Tableau and R.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://khazratjon.github.io/Khazratjon-Amonov-Portfolio/">
+<meta property="og:image" content="https://khazratjon.github.io/Khazratjon-Amonov-Portfolio/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
@@ -89,6 +95,18 @@
     font-weight: 500; font-size: 15px; color: var(--ink-2); transition: background .2s, color .2s;
   }
   .nav-links a:hover { background: var(--cream-2); color: var(--ink); }
+  .nav-right { display: flex; align-items: center; gap: 6px; }
+  .icon-btn {
+    width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+    color: var(--ink-2); text-decoration: none; transition: background .2s, color .2s;
+  }
+  .icon-btn:hover { background: var(--cream-2); color: var(--ink); }
+  .hero-links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 18px; }
+  .hero-links a { font-weight: 700; font-size: 15px; color: var(--ink-2); text-decoration: none; border-bottom: 2px solid var(--line); padding-bottom: 2px; }
+  .hero-links a:hover { color: var(--ink); border-color: var(--tomato); }
+  .subhead { font-family: var(--display); font-size: 24px; font-weight: 800; margin: 18px 0 2px; color: var(--ink-2); }
+  .shot { border-radius: var(--radius); overflow: hidden; border: 1px solid rgba(255,255,255,.16); box-shadow: var(--shadow-pop); }
+  .shot img { width: 100%; height: auto; }
 
   /* ---------- Buttons & chips ---------- */
   .btn {
@@ -321,7 +339,11 @@
       <li><a href="#experience">Experience</a></li>
       <li><a href="#education">Education</a></li>
     </ul>
-    <a class="btn btn-dark btn-sm" href="mailto:khazratjona3@gmail.com">Say hello</a>
+    <div class="nav-right">
+      <a class="icon-btn" href="https://www.linkedin.com/in/khazratjon-n-amonov" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a class="icon-btn" href="https://github.com/Khazratjon" target="_blank" rel="noopener" aria-label="GitHub profile"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a>
+      <a class="btn btn-dark btn-sm" href="mailto:khazratjona3@gmail.com">Say hello</a>
+    </div>
   </div>
 </nav>
 
@@ -335,8 +357,14 @@
         <h1 style="margin-top: 22px">Hi, I'm <span class="hl">Khazratjon.</span></h1>
         <p class="hero-sub">Data Analytics student at Baruch College who turns raw data into decision-ready insights with Python, SQL, Tableau and R.</p>
         <div class="hero-actions">
-          <a class="btn btn-dark" href="mailto:khazratjona3@gmail.com">Email me →</a>
-          <a class="btn btn-light" href="tel:+13478330788">(347) 833-0788</a>
+          <a class="btn btn-dark" href="#projects">See my work →</a>
+          <a class="btn btn-light" href="Khazratjon_Amonov_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        </div>
+        <div class="hero-links">
+          <a href="https://www.linkedin.com/in/khazratjon-n-amonov" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/Khazratjon" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="mailto:khazratjona3@gmail.com">Email</a>
+          <a href="tel:+13478330788">(347) 833-0788</a>
         </div>
         <div class="hero-meta">
           <span class="chip">Python</span>
@@ -458,6 +486,9 @@
           <div class="pipe-step" style="background: var(--pink)"><span class="n">4</span>Challenge<small>second opinion</small></div>
           <div class="pipe-step" style="background: var(--lilac)"><span class="n">5</span>Fact-check<small>non-LLM auditor</small></div>
         </div>
+        <a class="shot" style="grid-column: 1 / -1" href="https://khazratjon.github.io/Fraud.ly/" target="_blank" rel="noopener" aria-label="Open the Fraud.ly live app">
+          <img src="fraudly-preview.jpg" alt="Screenshot of the Fraud.ly web app home page: Open the right provider first, with the five-stage pipeline" width="1280" height="799" loading="lazy">
+        </a>
       </article>
 
       <!-- Loan Approval -->
@@ -501,6 +532,8 @@
     </div>
     <div class="jobs">
 
+      <h3 class="subhead" data-reveal>Work</h3>
+
       <article class="card job" data-reveal>
         <div class="job-when"><span class="tag" style="background: var(--sky-soft)">Analytics</span><span class="date">Jun 2026 – Present</span></div>
         <div>
@@ -509,18 +542,6 @@
           <ul>
             <li>Remodeling stock valuation analyses from Excel in Python across 34,500 records and 1,500 tickers, applying data cleaning, EDA, and statistical testing</li>
             <li>Constructing classification, clustering, and time-series models; used CTGAN synthetic data to fix class imbalance and raise minority-class recall and F1</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card job" data-reveal>
-        <div class="job-when"><span class="tag" style="background: var(--pink-soft)">Nonprofit</span><span class="date">Feb 2025 – May 2025</span></div>
-        <div>
-          <h3>Development and Fundraising Intern</h3>
-          <p class="org">Al Maqam Studio · New York, NY</p>
-          <ul>
-            <li>Researched and added 50+ grants to a shared database and drafted materials for applications like Mid Atlantic Arts by matching requirements to the nonprofit’s mission</li>
-            <li>Cleaned the grants database and screened them for eligibility so the nonprofit applied only to qualifying ones</li>
           </ul>
         </div>
       </article>
@@ -538,6 +559,18 @@
       </article>
 
       <article class="card job" data-reveal>
+        <div class="job-when"><span class="tag" style="background: var(--pink-soft)">Nonprofit</span><span class="date">Feb 2025 – May 2025</span></div>
+        <div>
+          <h3>Development and Fundraising Intern</h3>
+          <p class="org">Al Maqam Studio · New York, NY</p>
+          <ul>
+            <li>Researched and added 50+ grants to a shared database and drafted materials for applications like Mid Atlantic Arts by matching requirements to the nonprofit’s mission</li>
+            <li>Cleaned the grants database and screened them for eligibility so the nonprofit applied only to qualifying ones</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card job" data-reveal>
         <div class="job-when"><span class="tag" style="background: var(--tomato-soft)">Operations</span><span class="date">Aug 2019 – Aug 2023</span></div>
         <div>
           <h3>Assistant Manager</h3>
@@ -548,6 +581,8 @@
           </ul>
         </div>
       </article>
+
+      <h3 class="subhead" data-reveal>Leadership &amp; involvement</h3>
 
       <article class="card job" data-reveal>
         <div class="job-when"><span class="tag" style="background: var(--lilac-soft)">Leadership</span><span class="date">Aug 2026 – Present</span></div>
@@ -564,7 +599,7 @@
       <article class="card job" data-reveal>
         <div class="job-when"><span class="tag" style="background: var(--mint-soft)">Leadership</span><span class="date">Sept 2026 – Present</span></div>
         <div>
-          <h3>Student Affairs Volunteer</h3>
+          <h3>Student Affairs Committee Member</h3>
           <p class="org">Undergraduate Student Government (USG), Baruch College · New York, NY</p>
           <ul>
             <li>Supporting 10+ student-life events per semester, from planning and promotion to day-of logistics</li>
@@ -602,7 +637,6 @@
         <p class="degree">Bachelor of Business Administration · New York, NY</p>
         <p class="major">Major: Computer Information Systems (Data Analytics) · Minor: Communication Studies</p>
         <dl>
-          <div><dt>Scholarship</dt><dd>Music Tech Scholarship</dd></div>
           <div><dt>Coursework</dt><dd>Programming and Computational Thinking · Foundations of Predictive Analysis · Statistical Computing</dd></div>
         </dl>
       </div>
@@ -632,6 +666,9 @@
       <p class="lead">khazratjona3@gmail.com · (347) 833-0788 · Brooklyn, NY</p>
       <div class="contact-actions">
         <a class="btn btn-dark" href="mailto:khazratjona3@gmail.com">Email me →</a>
+        <a class="btn btn-light" href="https://www.linkedin.com/in/khazratjon-n-amonov" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-light" href="https://github.com/Khazratjon" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-light" href="Khazratjon_Amonov_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
         <a class="btn btn-light" href="tel:+13478330788">Call (347) 833-0788</a>
       </div>
     </div>
